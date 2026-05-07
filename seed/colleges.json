@@ -1,0 +1,135 @@
+[
+  {
+    "id": "iit-bombay",
+    "name": "Indian Institute of Technology Bombay",
+    "type": "govt",
+    "fees": 250000,
+    "courses": ["btech-cse", "btech-it"],
+    "jobRoles": ["Software Engineer", "Data Scientist", "Research Scientist", "Product Manager"],
+    "relevantExams": ["jee-main", "jee-advanced"],
+    "trends": "High placement rates, average package 25+ LPA",
+    "cutoffs": "JEE Advanced Rank < 1000 for CSE",
+    "eligibility": "10+2 with PCM, JEE Advanced qualified",
+    "facilities": ["Hostels", "Library", "Sports Complex", "Research Labs", "Incubation Center"],
+    "website": "https://www.iitb.ac.in",
+    "location": {
+      "lat": 19.0760,
+      "lng": 72.8777,
+      "address": "Powai, Mumbai, Maharashtra 400076"
+    }
+  },
+  {
+    "id": "iit-delhi",
+    "name": "Indian Institute of Technology Delhi",
+    "type": "govt",
+    "fees": 240000,
+    "courses": ["btech-cse", "btech-it"],
+    "jobRoles": ["Software Engineer", "AI Engineer", "Systems Analyst", "Consultant"],
+    "relevantExams": ["jee-main", "jee-advanced"],
+    "trends": "Excellent industry connections, average package 20+ LPA",
+    "cutoffs": "JEE Advanced Rank < 2000 for CSE",
+    "eligibility": "10+2 with PCM, JEE Advanced qualified",
+    "facilities": ["Hostels", "Central Library", "Sports Facilities", "Research Centers", "Startup Hub"],
+    "website": "https://www.iitd.ac.in",
+    "location": {
+      "lat": 28.5450,
+      "lng": 77.1926,
+      "address": "Hauz Khas, New Delhi 110016"
+    }
+  },
+  {
+    "id": "aiims-delhi",
+    "name": "All India Institute of Medical Sciences Delhi",
+    "type": "govt",
+    "fees": 15000,
+    "courses": ["mbbs"],
+    "jobRoles": ["Doctor", "Surgeon", "Medical Researcher", "Specialist"],
+    "relevantExams": ["neet", "aiims"],
+    "trends": "Premier medical institute, 100% placement in healthcare",
+    "cutoffs": "NEET Rank < 100",
+    "eligibility": "10+2 with PCB, NEET qualified",
+    "facilities": ["Hostels", "Medical Library", "Hospital", "Research Labs", "Simulation Center"],
+    "website": "https://www.aiims.edu",
+    "location": {
+      "lat": 28.5627,
+      "lng": 77.2090,
+      "address": "Ansari Nagar, New Delhi 110029"
+    }
+  },
+  {
+    "id": "nlsiu-bangalore",
+    "name": "National Law School of India University",
+    "type": "govt",
+    "fees": 200000,
+    "courses": ["llb"],
+    "jobRoles": ["Lawyer", "Corporate Counsel", "Judge", "Legal Advisor"],
+    "relevantExams": ["clat"],
+    "trends": "Top law school, excellent placement in corporate law",
+    "cutoffs": "CLAT Rank < 150",
+    "eligibility": "10+2 with 45% marks, CLAT qualified",
+    "facilities": ["Hostels", "Law Library", "Moot Court", "Legal Aid Clinic", "Sports Complex"],
+    "website": "https://www.nls.ac.in",
+    "location": {
+      "lat": 12.9352,
+      "lng": 77.5805,
+      "address": "Nagarbhavi, Bangalore 560072"
+    }
+  },
+  {
+    "id": "iim-ahmedabad",
+    "name": "Indian Institute of Management Ahmedabad",
+    "type": "govt",
+    "fees": 2500000,
+    "courses": ["pg"],
+    "jobRoles": ["Business Manager", "Consultant", "Investment Banker", "Entrepreneur"],
+    "relevantExams": ["cat"],
+    "trends": "Top B-school, average package 30+ LPA",
+    "cutoffs": "CAT Percentile > 99",
+    "eligibility": "Graduation with 50% marks, CAT qualified",
+    "facilities": ["Hostels", "Management Library", "Case Study Center", "Incubation Center", "Sports Facilities"],
+    "website": "https://www.iima.ac.in",
+    "location": {
+      "lat": 23.0225,
+      "lng": 72.5714,
+      "address": "Vastrapur, Ahmedabad 380015"
+    }
+  },
+  {
+    "id": "nitk-surathkal",
+    "name": "National Institute of Technology Karnataka",
+    "type": "govt",
+    "fees": 180000,
+    "courses": ["btech-cse", "btech-it"],
+    "jobRoles": ["Software Engineer", "Network Engineer", "System Administrator", "Developer"],
+    "relevantExams": ["jee-main"],
+    "trends": "Good placement record, average package 12-15 LPA",
+    "cutoffs": "JEE Main Rank < 15000",
+    "eligibility": "10+2 with PCM, JEE Main qualified",
+    "facilities": ["Hostels", "Central Library", "Computer Center", "Sports Complex", "Workshops"],
+    "website": "https://www.nitk.ac.in",
+    "location": {
+      "lat": 13.0129,
+      "lng": 74.7951,
+      "address": "Surathkal, Mangalore 575025"
+    }
+  },
+  {
+    "id": "bits-pilani",
+    "name": "Birla Institute of Technology and Science Pilani",
+    "type": "govt",
+    "fees": 400000,
+    "courses": ["btech-cse", "btech-it"],
+    "jobRoles": ["Software Engineer", "Data Analyst", "Product Developer", "Research Engineer"],
+    "relevantExams": ["bitsat"],
+    "trends": "Excellent placements, average package 20+ LPA",
+    "cutoffs": "BITSAT Score > 300",
+    "eligibility": "10+2 with PCM, BITSAT qualified",
+    "facilities": ["Hostels", "Library", "Labs", "Sports Facilities", "Innovation Center"],
+    "website": "https://www.bits-pilani.ac.in",
+    "location": {
+      "lat": 28.3598,
+      "lng": 75.5872,
+      "address": "Pilani, Rajasthan 333031"
+    }
+  }
+]

@@ -1,0 +1,78 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Users can read and write their own profile
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+      
+      // Anyone can read public user profiles (for display purposes)
+      allow read: if request.auth != null && 
+        resource.data.keys().hasAll(['displayName', 'role']) &&
+        resource.data.role in ['student', 'parent'];
+    }
+    
+    // Catalog collections (read-only for authenticated users)
+    match /catalogs/{catalogId} {
+      allow read: if request.auth != null;
+      allow write: if false; // Catalogs are managed by admin only
+    }
+    
+    // Colleges collection
+    match /colleges/{collegeId} {
+      allow read: if request.auth != null;
+      allow write: if false; // Colleges are managed by admin only
+    }
+    
+    // Courses collection
+    match /courses/{courseId} {
+      allow read: if request.auth != null;
+      allow write: if false; // Courses are managed by admin only
+    }
+    
+    // Exams collection
+    match /exams/{examId} {
+      allow read: if request.auth != null;
+      allow write: if false; // Exams are managed by admin only
+    }
+    
+    // Scholarships collection
+    match /scholarships/{scholarshipId} {
+      allow read: if request.auth != null;
+      allow write: if false; // Scholarships are managed by admin only
+    }
+    
+    // Timeline collection
+    match /timeline/{timelineId} {
+      allow read: if request.auth != null;
+      allow write: if false; // Timeline is managed by admin only
+    }
+    
+    // User-specific saved items
+    match /users/{userId}/savedColleges/{savedCollegeId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    match /users/{userId}/savedMaterials/{savedMaterialId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    match /users/{userId}/savedScholarships/{savedScholarshipId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Recommendations collection
+    match /recommendations/{recommendationId} {
+      allow read: if request.auth != null && 
+        resource.data.uid == request.auth.uid;
+      allow write: if request.auth != null && 
+        request.auth.uid == resource.data.uid;
+      allow create: if request.auth != null && 
+        request.auth.uid == request.resource.data.uid;
+    }
+    
+    // Deny all other access
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

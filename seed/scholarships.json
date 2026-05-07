@@ -1,0 +1,102 @@
+[
+  {
+    "id": "pm-scholarship",
+    "name": "PM Scholarship Scheme",
+    "category": "Merit-based",
+    "annualIncomeLimit": 800000,
+    "location": "All India",
+    "description": "Merit-based scholarship for students pursuing higher education",
+    "link": "https://www.scholarships.gov.in",
+    "deadline": "2025-03-31"
+  },
+  {
+    "id": "national-scholarship",
+    "name": "National Scholarship Portal",
+    "category": "Merit-based",
+    "annualIncomeLimit": 600000,
+    "location": "All India",
+    "description": "Central government scholarships for meritorious students",
+    "link": "https://www.nationalscholarship.gov.in",
+    "deadline": "2025-02-28"
+  },
+  {
+    "id": "karnataka-scholarship",
+    "name": "Karnataka State Scholarship",
+    "category": "State-based",
+    "annualIncomeLimit": 500000,
+    "location": "Karnataka",
+    "description": "Scholarship for Karnataka domicile students",
+    "link": "https://www.karnatakascholarship.gov.in",
+    "deadline": "2025-01-31"
+  },
+  {
+    "id": "minority-scholarship",
+    "name": "Minority Community Scholarship",
+    "category": "Community-based",
+    "annualIncomeLimit": 250000,
+    "location": "All India",
+    "description": "Scholarship for students from minority communities",
+    "link": "https://www.minorityscholarship.gov.in",
+    "deadline": "2025-04-15"
+  },
+  {
+    "id": "sc-st-scholarship",
+    "name": "SC/ST Scholarship Scheme",
+    "category": "Caste-based",
+    "annualIncomeLimit": 800000,
+    "location": "All India",
+    "description": "Post-matric scholarship for SC/ST students",
+    "link": "https://www.scholarships.gov.in/scst",
+    "deadline": "2025-03-15"
+  },
+  {
+    "id": "obc-scholarship",
+    "name": "OBC Scholarship Scheme",
+    "category": "Caste-based",
+    "annualIncomeLimit": 1000000,
+    "location": "All India",
+    "description": "Post-matric scholarship for OBC students",
+    "link": "https://www.scholarships.gov.in/obc",
+    "deadline": "2025-02-28"
+  },
+  {
+    "id": "girl-child-scholarship",
+    "name": "Girl Child Scholarship",
+    "category": "Gender-based",
+    "annualIncomeLimit": 600000,
+    "location": "All India",
+    "description": "Scholarship for girl students pursuing higher education",
+    "link": "https://www.girlchildscholarship.gov.in",
+    "deadline": "2025-03-20"
+  },
+  {
+    "id": "sports-scholarship",
+    "name": "Sports Excellence Scholarship",
+    "category": "Sports-based",
+    "annualIncomeLimit": 800000,
+    "location": "All India",
+    "description": "Scholarship for outstanding sportspersons",
+    "link": "https://www.sportsscholarship.gov.in",
+    "deadline": "2025-01-20"
+  },
+  {
+    "id": "defence-scholarship",
+    "name": "Defence Personnel Scholarship",
+    "category": "Special Category",
+    "annualIncomeLimit": 1500000,
+    "location": "All India",
+    "description": "Scholarship for children of defence personnel",
+    "link": "https://www.defencescholarship.gov.in",
+    "deadline": "2025-02-10"
+  },
+  {
+    "id": "rural-scholarship",
+    "name": "Rural Area Scholarship",
+    "category": "Location-based",
+    "annualIncomeLimit": 400000,
+    "location": "Rural Areas",
+    "description": "Scholarship for students from rural areas",
+    "link": "https://www.ruralscholarship.gov.in",
+    "deadline": "2025-03-10"
+  }
+]

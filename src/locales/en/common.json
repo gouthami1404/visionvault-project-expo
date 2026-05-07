@@ -1,0 +1,137 @@
+{
+  "app": {
+    "name": "VISIONVAULT",
+    "tagline": "One-Stop Personalized Career & Education Adviser"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "landing": {
+    "title": "Who are you?",
+    "studentCard": "Student",
+    "parentCard": "Parent",
+    "studentDescription": "Explore career paths and educational opportunities",
+    "parentDescription": "Guide your child's educational journey"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot password?",
+    "loginWithGoogle": "Login with Google",
+    "loginWithPhone": "Login with Phone",
+    "phone": "Phone Number",
+    "sendOTP": "Send OTP",
+    "verifyOTP": "Verify OTP",
+    "otp": "Enter OTP",
+    "displayName": "Full Name",
+    "offlineMode": "Offline Mode",
+    "offlineDescription": "Continue using cached data without internet"
+  },
+  "education": {
+    "title": "Where are you in your education journey?",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "10th": "10th Grade",
+    "12th": "12th Grade", 
+    "UG": "Undergraduate",
+    "PG": "Postgraduate"
+  },
+  "quiz": {
+    "interests": {
+      "title": "Select Your Interests",
+      "description": "Choose areas that interest you the most",
+      "learnMore": "Learn more",
+      "science": "Science",
+      "technology": "Technology",
+      "medicine": "Medicine",
+      "arts": "Arts",
+      "commerce": "Commerce",
+      "law": "Law",
+      "sports": "Sports",
+      "it": "Information Technology",
+      "design": "Design",
+      "agriculture": "Agriculture",
+      "socialService": "Social Service"
+    },
+    "courses": {
+      "title": "Recommended Courses",
+      "description": "Based on your interests"
+    },
+    "exams": {
+      "title": "Relevant Exams",
+      "description": "Entrance exams you should consider"
+    },
+    "summary": {
+      "title": "Your Career Recommendations",
+      "description": "Personalized recommendations based on your interests",
+      "goToDashboard": "Go to Dashboard"
+    }
+  },
+  "dashboard": {
+    "welcome": "Welcome back!",
+    "colleges": {
+      "title": "Government Colleges",
+      "nearby": "Nearby Colleges",
+      "national": "National Institutes",
+      "viewMap": "View Map"
+    },
+    "timeline": {
+      "title": "Timeline Tracker",
+      "addReminder": "Add Reminder"
+    },
+    "materials": {
+      "title": "Study Materials",
+      "downloadOffline": "Download for offline",
+      "ebooks": "E-books",
+      "courses": "Free Courses",
+      "videos": "Videos"
+    },
+    "scholarships": {
+      "title": "Scholarships",
+      "filter": "Filter Scholarships",
+      "category": "Category",
+      "income": "Annual Income",
+      "location": "Location"
+    },
+    "jobs": {
+      "title": "Jobs & Career Services",
+      "comingSoon": "Coming Soon"
+    }
+  },
+  "offline": {
+    "title": "Offline Mode",
+    "description": "Continue using the app without internet connection",
+    "availableFeatures": "Available Features",
+    "precacheCatalogs": "Precache Catalogs",
+    "cachedData": "Cached data will be available offline"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "notifications": "Notifications",
+    "privacy": "Privacy",
+    "about": "About"
+  },
+  "common": {
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "required": "Required field",
+    "optional": "Optional"
+  },
+  "legal": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

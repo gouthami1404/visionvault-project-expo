@@ -1,0 +1,137 @@
+{
+  "app": {
+    "name": "VISIONVAULT",
+    "tagline": "वन-स्टॉप व्यक्तिगत करियर और शिक्षा सलाहकार"
+  },
+  "navigation": {
+    "home": "होम",
+    "dashboard": "डैशबोर्ड",
+    "settings": "सेटिंग्स",
+    "logout": "लॉगआउट"
+  },
+  "landing": {
+    "title": "आप कौन हैं?",
+    "studentCard": "छात्र",
+    "parentCard": "अभिभावक",
+    "studentDescription": "करियर पथ और शैक्षणिक अवसरों का अन्वेषण करें",
+    "parentDescription": "अपने बच्चे की शैक्षणिक यात्रा का मार्गदर्शन करें"
+  },
+  "auth": {
+    "login": "लॉगिन",
+    "signup": "साइन अप",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "confirmPassword": "पासवर्ड की पुष्टि करें",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "loginWithGoogle": "Google के साथ लॉगिन करें",
+    "loginWithPhone": "फोन के साथ लॉगिन करें",
+    "phone": "फोन नंबर",
+    "sendOTP": "OTP भेजें",
+    "verifyOTP": "OTP सत्यापित करें",
+    "otp": "OTP दर्ज करें",
+    "displayName": "पूरा नाम",
+    "offlineMode": "ऑफलाइन मोड",
+    "offlineDescription": "इंटरनेट के बिना कैश्ड डेटा का उपयोग जारी रखें"
+  },
+  "education": {
+    "title": "आप अपनी शिक्षा यात्रा में कहाँ हैं?",
+    "stepIndicator": "कुल {{total}} में से चरण {{current}}",
+    "10th": "10वीं कक्षा",
+    "12th": "12वीं कक्षा",
+    "UG": "स्नातक",
+    "PG": "स्नातकोत्तर"
+  },
+  "quiz": {
+    "interests": {
+      "title": "अपनी रुचियां चुनें",
+      "description": "वे क्षेत्र चुनें जो आपको सबसे अधिक आकर्षित करते हैं",
+      "learnMore": "और जानें",
+      "science": "विज्ञान",
+      "technology": "प्रौद्योगिकी",
+      "medicine": "चिकित्सा",
+      "arts": "कला",
+      "commerce": "वाणिज्य",
+      "law": "कानून",
+      "sports": "खेल",
+      "it": "सूचना प्रौद्योगिकी",
+      "design": "डिजाइन",
+      "agriculture": "कृषि",
+      "socialService": "सामाजिक सेवा"
+    },
+    "courses": {
+      "title": "अनुशंसित पाठ्यक्रम",
+      "description": "आपकी रुचियों के आधार पर"
+    },
+    "exams": {
+      "title": "प्रासंगिक परीक्षाएं",
+      "description": "प्रवेश परीक्षाएं जिन पर विचार करना चाहिए"
+    },
+    "summary": {
+      "title": "आपके करियर की सिफारिशें",
+      "description": "आपकी रुचियों के आधार पर व्यक्तिगत सिफारिशें",
+      "goToDashboard": "डैशबोर्ड पर जाएं"
+    }
+  },
+  "dashboard": {
+    "welcome": "वापसी पर स्वागत है!",
+    "colleges": {
+      "title": "सरकारी कॉलेज",
+      "nearby": "नजदीकी कॉलेज",
+      "national": "राष्ट्रीय संस्थान",
+      "viewMap": "मानचित्र देखें"
+    },
+    "timeline": {
+      "title": "समयरेखा ट्रैकर",
+      "addReminder": "रिमाइंडर जोड़ें"
+    },
+    "materials": {
+      "title": "अध्ययन सामग्री",
+      "downloadOffline": "ऑफलाइन के लिए डाउनलोड करें",
+      "ebooks": "ई-बुक्स",
+      "courses": "मुफ्त पाठ्यक्रम",
+      "videos": "वीडियो"
+    },
+    "scholarships": {
+      "title": "छात्रवृत्तियां",
+      "filter": "छात्रवृत्तियां फ़िल्टर करें",
+      "category": "श्रेणी",
+      "income": "वार्षिक आय",
+      "location": "स्थान"
+    },
+    "jobs": {
+      "title": "नौकरियां और करियर सेवाएं",
+      "comingSoon": "जल्द आ रहा है"
+    }
+  },
+  "offline": {
+    "title": "ऑफलाइन मोड",
+    "description": "इंटरनेट कनेक्शन के बिना ऐप का उपयोग जारी रखें",
+    "availableFeatures": "उपलब्ध सुविधाएं",
+    "precacheCatalogs": "कैटलॉग प्रीकैश करें",
+    "cachedData": "कैश्ड डेटा ऑफलाइन उपलब्ध होगा"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "language": "भाषा",
+    "theme": "थीम",
+    "notifications": "सूचनाएं",
+    "privacy": "गोपनीयता",
+    "about": "के बारे में"
+  },
+  "common": {
+    "next": "अगला",
+    "previous": "पिछला",
+    "submit": "जमा करें",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफलता",
+    "required": "आवश्यक फ़ील्ड",
+    "optional": "वैकल्पिक"
+  },
+  "legal": {
+    "privacy": "गोपनीयता नीति",
+    "terms": "सेवा की शर्तें"
+  }
+}

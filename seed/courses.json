@@ -1,0 +1,98 @@
+[
+  {
+    "id": "btech-cse",
+    "domainId": "technology",
+    "name": "B.Tech Computer Science Engineering",
+    "shortDescription": "Study programming, algorithms, AI, and software development",
+    "syllabusUrl": "https://example.com/btech-cse-syllabus",
+    "videoUrl": "https://youtube.com/watch?v=btech-cse-intro"
+  },
+  {
+    "id": "mbbs",
+    "domainId": "medicine",
+    "name": "MBBS - Bachelor of Medicine and Surgery",
+    "shortDescription": "Comprehensive medical education and clinical training",
+    "syllabusUrl": "https://example.com/mbbs-syllabus",
+    "videoUrl": "https://youtube.com/watch?v=mbbs-intro"
+  },
+  {
+    "id": "bcom",
+    "domainId": "commerce",
+    "name": "B.Com - Bachelor of Commerce",
+    "shortDescription": "Business studies, accounting, finance, and economics",
+    "syllabusUrl": "https://example.com/bcom-syllabus",
+    "videoUrl": "https://youtube.com/watch?v=bcom-intro"
+  },
+  {
+    "id": "ba-english",
+    "domainId": "arts",
+    "name": "BA English Literature",
+    "shortDescription": "Study English literature, language, and critical analysis",
+    "syllabusUrl": "https://example.com/ba-english-syllabus",
+    "videoUrl": "https://youtube.com/watch?v=ba-english-intro"
+  },
+  {
+    "id": "llb",
+    "domainId": "law",
+    "name": "LLB - Bachelor of Law",
+    "shortDescription": "Legal studies, constitutional law, and judicial procedures",
+    "syllabusUrl": "https://example.com/llb-syllabus",
+    "videoUrl": "https://youtube.com/watch?v=llb-intro"
+  },
+  {
+    "id": "btech-it",
+    "domainId": "it",
+    "name": "B.Tech Information Technology",
+    "shortDescription": "Network systems, cybersecurity, and IT infrastructure",
+    "syllabusUrl": "https://example.com/btech-it-syllabus",
+    "videoUrl": "https://youtube.com/watch?v=btech-it-intro"
+  },
+  {
+    "id": "bdes",
+    "domainId": "design",
+    "name": "B.Des - Bachelor of Design",
+    "shortDescription": "Visual communication, product design, and digital media",
+    "syllabusUrl": "https://example.com/bdes-syllabus",
+    "videoUrl": "https://youtube.com/watch?v=bdes-intro"
+  },
+  {
+    "id": "bsc-agriculture",
+    "domainId": "agriculture",
+    "name": "B.Sc Agriculture",
+    "shortDescription": "Modern farming techniques, agronomy, and food science",
+    "syllabusUrl": "https://example.com/bsc-agriculture-syllabus",
+    "videoUrl": "https://youtube.com/watch?v=bsc-agriculture-intro"
+  },
+  {
+    "id": "bsw",
+    "domainId": "socialService",
+    "name": "BSW - Bachelor of Social Work",
+    "shortDescription": "Community development, social welfare, and counseling",
+    "syllabusUrl": "https://example.com/bsw-syllabus",
+    "videoUrl": "https://youtube.com/watch?v=bsw-intro"
+  },
+  {
+    "id": "bpe",
+    "domainId": "sports",
+    "name": "B.P.E - Bachelor of Physical Education",
+    "shortDescription": "Sports science, physical training, and athletics management",
+    "syllabusUrl": "https://example.com/bpe-syllabus",
+    "videoUrl": "https://youtube.com/watch?v=bpe-intro"
+  },
+  {
+    "id": "bsc-physics",
+    "domainId": "science",
+    "name": "B.Sc Physics",
+    "shortDescription": "Classical and modern physics, mathematical methods, and research",
+    "syllabusUrl": "https://example.com/bsc-physics-syllabus",
+    "videoUrl": "https://youtube.com/watch?v=bsc-physics-intro"
+  },
+  {
+    "id": "bsc-chemistry",
+    "domainId": "science",
+    "name": "B.Sc Chemistry",
+    "shortDescription": "Organic, inorganic, and physical chemistry with laboratory work",
+    "syllabusUrl": "https://example.com/bsc-chemistry-syllabus",
+    "videoUrl": "https://youtube.com/watch?v=bsc-chemistry-intro"
+  }
+]

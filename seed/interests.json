@@ -1,0 +1,57 @@
+[
+  {
+    "id": "science",
+    "labelKey": "quiz.interests.science",
+    "descriptionKey": "Physics, Chemistry, Biology, and related fields"
+  },
+  {
+    "id": "technology",
+    "labelKey": "quiz.interests.technology",
+    "descriptionKey": "Software development, AI, machine learning, and innovation"
+  },
+  {
+    "id": "medicine",
+    "labelKey": "quiz.interests.medicine",
+    "descriptionKey": "Healthcare, medical research, and life sciences"
+  },
+  {
+    "id": "arts",
+    "labelKey": "quiz.interests.arts",
+    "descriptionKey": "Fine arts, performing arts, literature, and humanities"
+  },
+  {
+    "id": "commerce",
+    "labelKey": "quiz.interests.commerce",
+    "descriptionKey": "Business, finance, accounting, and economics"
+  },
+  {
+    "id": "law",
+    "labelKey": "quiz.interests.law",
+    "descriptionKey": "Legal studies, judiciary, and corporate law"
+  },
+  {
+    "id": "sports",
+    "labelKey": "quiz.interests.sports",
+    "descriptionKey": "Athletics, physical education, and sports management"
+  },
+  {
+    "id": "it",
+    "labelKey": "quiz.interests.it",
+    "descriptionKey": "Information technology, cybersecurity, and data science"
+  },
+  {
+    "id": "design",
+    "labelKey": "quiz.interests.design",
+    "descriptionKey": "Graphic design, UX/UI, fashion, and industrial design"
+  },
+  {
+    "id": "agriculture",
+    "labelKey": "quiz.interests.agriculture",
+    "descriptionKey": "Farming, agronomy, food science, and rural development"
+  },
+  {
+    "id": "socialService",
+    "labelKey": "quiz.interests.socialService",
+    "descriptionKey": "Social work, community development, and NGOs"
+  }
+]
