@@ -1,6 +1,6 @@
 import { initializeApp } from 'firebase/app'
 import { getAuth, GoogleAuthProvider, signInWithPopup, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendPasswordResetEmail, signOut } from 'firebase/auth'
-import { getFirestore, collection, doc, setDoc, getDoc, updateDoc, query, where, getDocs } from 'firebase/firestore'
+import { getFirestore, collection, doc, setDoc, getDoc, updateDoc, query, where, getDocs, serverTimestamp } from 'firebase/firestore'
 import type { UserProfile } from '../types'
 
 // Firebase configuration
@@ -224,6 +224,62 @@ export const getSavedMaterials = async (uid: string) => {
     return querySnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }))
   } catch (error) {
     console.error('Get saved materials error:', error)
+    throw error
+  }
+}
+
+export const saveOnboardingData = async (uid: string, onboardingData: any) => {
+  try {
+    const docRef = doc(db, 'users', uid, 'onboarding')
+    await setDoc(docRef, {
+      ...onboardingData,
+      createdAt: serverTimestamp(),
+      updatedAt: serverTimestamp()
+    })
+    return docRef.id
+  } catch (error) {
+    console.error('Save onboarding data error:', error)
+    throw error
+  }
+}
+
+export const saveAssessmentResults = async (uid: string, assessmentResults: any) => {
+  try {
+    const docRef = doc(db, 'users', uid, 'assessments')
+    await setDoc(docRef, {
+      ...assessmentResults,
+      createdAt: serverTimestamp(),
+      updatedAt: serverTimestamp()
+    })
+    return docRef.id
+  } catch (error) {
+    console.error('Save assessment results error:', error)
+    throw error
+  }
+}
+
+export const getAssessmentResults = async (uid: string) => {
+  try {
+    const q = query(collection(db, 'users', uid, 'assessments'))
+    const querySnapshot = await getDocs(q)
+    return querySnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }))
+  } catch (error) {
+    console.error('Get assessment results error:', error)
+    throw error
+  }
+}
+
+export const saveRecommendations = async (uid: string, recommendations: any) => {
+  try {
+    const docRef = doc(db, 'users', uid, 'recommendations')
+    await setDoc(docRef, {
+      ...recommendations,
+      createdAt: serverTimestamp(),
+      updatedAt: serverTimestamp()
+    })
+    return docRef.id
+  } catch (error) {
+    console.error('Save recommendations error:', error)
     throw error
   }
 }

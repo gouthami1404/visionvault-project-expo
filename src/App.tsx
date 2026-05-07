@@ -16,6 +16,9 @@ const Landing = React.lazy(() => import('./routes/Landing'))
 const Login = React.lazy(() => import('./routes/Login'))
 const ParentLogin = React.lazy(() => import('./routes/ParentLogin'))
 const Level = React.lazy(() => import('./routes/Level'))
+const Onboarding = React.lazy(() => import('./routes/Onboarding'))
+const Assessment = React.lazy(() => import('./routes/Assessment'))
+const Results = React.lazy(() => import('./routes/Results'))
 const QuizInterests = React.lazy(() => import('./routes/Quiz/Interests'))
 const QuizCourses = React.lazy(() => import('./routes/Quiz/Courses'))
 const QuizExams = React.lazy(() => import('./routes/Quiz/Exams'))
@@ -111,6 +114,9 @@ function App() {
               <Route path="/" element={<Landing />} />
               <Route path="/login" element={<Login />} />
               <Route path="/parent/login" element={<ParentLogin />} />
+              <Route path="/onboarding" element={<Onboarding />} />
+              <Route path="/assessment" element={<Assessment />} />
+              <Route path="/results" element={<Results />} />
               
               {/* Protected routes */}
               <Route 

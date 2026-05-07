@@ -177,7 +177,7 @@ const Landing: React.FC = () => {
               }}
               onClick={() => {
                 console.log('Get Started button clicked')
-                navigate('/login')
+                navigate('/onboarding')
               }}
             >
               Get Started
