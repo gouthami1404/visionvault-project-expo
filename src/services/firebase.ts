@@ -283,3 +283,91 @@ export const saveRecommendations = async (uid: string, recommendations: any) => 
     throw error
   }
 }
+
+// New domain-based analysis functions
+export const saveDomainAnalysis = async (uid: string, domainAnalysis: any) => {
+  try {
+    const docRef = doc(db, 'users', uid, 'domainAnalysis')
+    await setDoc(docRef, {
+      ...domainAnalysis,
+      createdAt: serverTimestamp(),
+      updatedAt: serverTimestamp()
+    })
+    return docRef.id
+  } catch (error) {
+    console.error('Save domain analysis error:', error)
+    throw error
+  }
+}
+
+export const saveCareerRecommendations = async (uid: string, careerRecommendations: any) => {
+  try {
+    const docRef = doc(db, 'users', uid, 'careerRecommendations')
+    await setDoc(docRef, {
+      ...careerRecommendations,
+      createdAt: serverTimestamp(),
+      updatedAt: serverTimestamp()
+    })
+    return docRef.id
+  } catch (error) {
+    console.error('Save career recommendations error:', error)
+    throw error
+  }
+}
+
+export const saveSkillRecommendations = async (uid: string, skillRecommendations: any) => {
+  try {
+    const docRef = doc(db, 'users', uid, 'skillRecommendations')
+    await setDoc(docRef, {
+      ...skillRecommendations,
+      createdAt: serverTimestamp(),
+      updatedAt: serverTimestamp()
+    })
+    return docRef.id
+  } catch (error) {
+    console.error('Save skill recommendations error:', error)
+    throw error
+  }
+}
+
+export const getDomainAnalysis = async (uid: string) => {
+  try {
+    const docRef = doc(db, 'users', uid, 'domainAnalysis')
+    const docSnap = await getDoc(docRef)
+    if (docSnap.exists()) {
+      return { id: docSnap.id, ...docSnap.data() }
+    }
+    return null
+  } catch (error) {
+    console.error('Get domain analysis error:', error)
+    throw error
+  }
+}
+
+export const getCareerRecommendations = async (uid: string) => {
+  try {
+    const docRef = doc(db, 'users', uid, 'careerRecommendations')
+    const docSnap = await getDoc(docRef)
+    if (docSnap.exists()) {
+      return { id: docSnap.id, ...docSnap.data() }
+    }
+    return null
+  } catch (error) {
+    console.error('Get career recommendations error:', error)
+    throw error
+  }
+}
+
+export const getSkillRecommendations = async (uid: string) => {
+  try {
+    const docRef = doc(db, 'users', uid, 'skillRecommendations')
+    const docSnap = await getDoc(docRef)
+    if (docSnap.exists()) {
+      return { id: docSnap.id, ...docSnap.data() }
+    }
+    return null
+  } catch (error) {
+    console.error('Get skill recommendations error:', error)
+    throw error
+  }
+}
